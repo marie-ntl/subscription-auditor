@@ -1,0 +1,31 @@
+==================================================
+SYNTHETIC TEST DATA - NOT A REAL EMAIL
+Created for the SaaS Subscription Auditor project.
+All names, addresses, amounts and IDs are fictional.
+==================================================
+
+From: Amazon.com.au <order-update@amazon.example>
+To: alex.sample@mail.example
+Date: Sat, 12 Sep 2026 14:47:00 +1000
+Subject: Your Amazon.com.au order #TEST-403-1185 has been placed
+
+Hello Alex,
+
+Thank you for your order. We'll let you know when your item ships.
+
+  Order number:        TEST-403-1185
+  Order date:          12 September 2026
+  Item:                USB-C Laptop Docking Station (1)
+  Item price:          $64.90 AUD
+  Delivery:            FREE Standard Delivery
+  Order total:         $64.90 AUD
+  Paid by:             Visa ending in 4321
+
+Delivering to:
+  Alex Sample
+  1 Example Street
+  Sampletown NSW 2000
+
+This is a one-time purchase.
+
+Amazon.com.au

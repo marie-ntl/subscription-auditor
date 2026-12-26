@@ -1,0 +1,27 @@
+==================================================
+SYNTHETIC TEST DATA - NOT A REAL EMAIL
+Created for the SaaS Subscription Auditor project.
+All names, addresses, amounts and IDs are fictional.
+==================================================
+
+From: Cloudflare <noreply@cloudflare.example>
+To: alex.sample@mail.example
+Date: Tue, 10 Nov 2026 03:30:00 +0000
+Subject: Your Cloudflare receipt [RCPT-TEST-7781]
+
+Receipt RCPT-TEST-7781
+
+  Date paid:           10 November 2026
+  Description:         Static IP add-on - monthly
+  Billing period:      10 Nov 2026 - 9 Dec 2026
+  Amount paid:         USD 5.00
+  Payment method:      Visa ending in 4321
+
+Note: This charge is billed in US dollars. Your bank may convert the
+amount to your local currency and may add an international transaction
+fee.
+
+Account: Alex Sample (account ID CF-TEST-55210)
+
+Thanks,
+Cloudflare Billing

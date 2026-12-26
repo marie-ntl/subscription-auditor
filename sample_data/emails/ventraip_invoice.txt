@@ -1,0 +1,31 @@
+==================================================
+SYNTHETIC TEST DATA - NOT A REAL EMAIL
+Created for the SaaS Subscription Auditor project.
+All names, addresses, amounts and IDs are fictional.
+==================================================
+
+From: VentraIP Australia <billing@ventraip.example>
+To: Alex Sample <alex.sample@mail.example>
+Date: Thu, 5 Nov 2026 06:02:00 +1100
+Subject: Tax Invoice INV-TEST-48213 - Payment received
+
+Hi Alex,
+
+Thanks for your payment. Here is your tax invoice.
+
+  Invoice number:      INV-TEST-48213
+  Invoice date:        5 November 2026
+  Service:             Web Hosting - Starter (sample-business.example)
+  Billing cycle:       Monthly
+  Amount (inc. GST):   $14.95 AUD
+  GST included:        $1.36 AUD
+  Paid by:             Visa ending in 4321
+  Next due date:       5 December 2026
+
+Billing address:
+  Alex Sample
+  1 Example Street
+  Sampletown NSW 2000
+
+Kind regards,
+VentraIP Australia Billing Team

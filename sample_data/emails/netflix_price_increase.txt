@@ -1,0 +1,31 @@
+==================================================
+SYNTHETIC TEST DATA - NOT A REAL EMAIL
+Created for the SaaS Subscription Auditor project.
+All names, addresses, amounts and IDs are fictional.
+==================================================
+
+From: Netflix <info@netflix.example>
+To: Alex Sample <alex.sample@mail.example>
+Date: Fri, 2 Oct 2026 09:14:00 +1000
+Subject: An update to your Netflix membership price
+
+Hi Alex,
+
+We're writing to let you know about a change to the price of your
+Netflix membership.
+
+  Current plan:        Standard
+  Current price:       $18.99 AUD per month
+  New price:           $20.99 AUD per month
+  New price starts:    2 November 2026 (your next billing date)
+
+You don't need to do anything to keep watching. The new price will be
+charged automatically to your card ending in 4321 on your next billing
+date.
+
+If you'd like to change or cancel your plan, you can do so at any time
+in your account settings.
+
+The Netflix Team
+
+Account ID: NFX-TEST-000123

@@ -1,0 +1,28 @@
+==================================================
+SYNTHETIC TEST DATA - NOT A REAL EMAIL
+Created for the SaaS Subscription Auditor project.
+All names, addresses, amounts and IDs are fictional.
+The price shown is made up and is not the real price.
+==================================================
+
+From: Anthropic <billing@anthropic.example>
+To: Alex Sample <alex.sample@mail.example>
+Date: Tue, 15 Sep 2026 10:05:00 +1000
+Subject: Your receipt from Anthropic - Claude Pro (annual)
+
+Hi Alex,
+
+Thanks for renewing your Claude Pro subscription.
+
+  Receipt number:      ANT-TEST-90455
+  Plan:                Claude Pro
+  Billing cycle:       Annual
+  Amount paid:         $330.00 AUD
+  Date paid:           15 September 2026
+  Next renewal date:   15 September 2027
+  Payment method:      Visa ending in 4321
+
+You can manage or cancel your subscription in your account settings
+before the next renewal date.
+
+The Anthropic team

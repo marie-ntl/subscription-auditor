@@ -78,7 +78,28 @@ All data is synthetic. Amounts are in AUD and do not reflect real prices.
 
 ---
 
+## Receipt emails (sample_data/emails/)
+
+| File | Matches statement line | What the app should extract | Trap / test |
+| --- | --- | --- | --- |
+| `netflix_price_increase.txt` | NETFLIX.COM MELBOURNE AU | Netflix, Standard plan, monthly, $18.99 → $20.99 from 2 Nov 2026 | **Price increase notice** before it shows on the statement |
+| `ventraip_invoice.txt` | VENTRAIP AUSTRALIA HOSTING | VentraIP, Web Hosting Starter, monthly, $14.95, next due 5 Dec 2026 | Baseline invoice |
+| `cloudflare_receipt.txt` | CLOUDFLARE INC SAN FRANCISCO US + INTL TRANSACTION FEE | Cloudflare, Static IP add-on, monthly, **USD 5.00** | **Currency**: USD on the email vs ~A$7.50 + $0.23 fee on the statement |
+| `claude_pro_annual.txt` | CLAUDE.AI ANNUAL SUBSCRIPTION | Claude Pro, **annual**, $330.00, next renewal **15 Sep 2027** | Confirms yearly billing and renewal date |
+| `amazon_order.txt` | AMAZON MKTPLC AU SYDNEY ($64.90, 12 Sep 2026) | Amazon, one-off order, $64.90 | **Trap**: says "one-time purchase", so it must NOT be flagged |
+
+### Redaction test
+Every email contains fake personal data that the local redaction step (Module 2) should remove or mask before anything is sent to the API:
+- Name: **Alex Sample**
+- Email: **alex.sample@mail.example**
+- Address: **1 Example Street, Sampletown NSW 2000** (VentraIP, Amazon)
+- Card: **Visa ending in 4321**
+- Account / receipt IDs (e.g. `NFX-TEST-000123`, `CF-TEST-55210`)
+
+All senders use reserved `.example` domains, so no address in these files is real.
+
+---
+
 ## Not yet covered (add later if needed)
 
 - **Duplicate tools** (e.g. two file-storage services): not in this data. Add a second hosting or streaming service to test duplicate detection in Module 4.
-- **Receipt emails**: still to be created (5 synthetic `.txt` files).
