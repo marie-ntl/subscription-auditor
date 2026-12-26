@@ -6,7 +6,7 @@ All data is synthetic. Amounts are in AUD and do not reflect real prices.
 
 ---
 
-## statement.csv (3 months: Sep–Nov 2026)
+## test_statement_3_months.csv (3 months: Sep–Nov 2026)
 
 ### Subscriptions (should be found)
 
@@ -31,7 +31,7 @@ All data is synthetic. Amounts are in AUD and do not reflect real prices.
 
 ---
 
-## statement_12_months.csv (12 months: Dec 2025–Nov 2026)
+## test_statement_12_months.csv (12 months: Dec 2025–Nov 2026)
 
 ### Subscriptions (should be found)
 
